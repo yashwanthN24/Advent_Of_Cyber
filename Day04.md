@@ -1,4 +1,4 @@
-## Gobuster 
+## Gobuster - Directory brute-forceing using predefined available wordlists
 
 <img width="1277" height="796" alt="image" src="https://github.com/user-attachments/assets/10e04181-4ab7-45c5-aa97-42732ee1d9ce" />
 
